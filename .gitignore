@@ -24,3 +24,16 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# MySQL data and socket files
+data/
+mysql-data/
+*.sock
+
+# Django
+*.pyc
+__pycache__/
+*.log
+.env
+db.sqlite3
+
